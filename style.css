@@ -1,0 +1,637 @@
+/* UNIVERSAL SELECTOR: Targets every HTML element */
+* {
+    /* Removes default spacing outside elements */
+    margin: 0;
+
+    /* Removes default spacing inside elements */
+    padding: 0;
+
+    /* Includes padding and borders within an element's total width and height */
+    box-sizing: border-box;
+
+    /* Removes the default underline from links */
+    text-decoration: none;
+
+    /* Makes scrolling between sections smooth */
+    scroll-behavior: smooth;
+}
+
+
+/* HTML BODY: Controls the general appearance of the webpage */
+body {
+    /* Sets the background colour of the entire website */
+    background-color: #080b14;
+
+    /* Sets the default text colour */
+    color: #ffffff;
+
+    /* Defines the font used throughout the website */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Sets the default line spacing for readability */
+    line-height: 1.6;
+}
+
+
+/* HEADER: Controls the navigation bar */
+.header {
+    /* Places the logo and navigation links horizontally */
+    display: flex;
+
+    /* Pushes the logo left and navigation right */
+    justify-content: space-between;
+
+    /* Aligns the logo and navigation vertically */
+    align-items: center;
+
+    /* Adds spacing inside the header */
+    padding: 20px 8%;
+
+    /* Keeps the header at the top while scrolling */
+    position: sticky;
+
+    /* Positions the sticky header at the top */
+    top: 0;
+
+    /* Ensures the header appears above other elements */
+    z-index: 100;
+
+    /* Gives the header a dark background */
+    background-color: #080b14;
+
+    /* Adds a subtle line beneath the header */
+    border-bottom: 1px solid #1e293b;
+}
+
+
+/* LOGO: Styles the NEXORA brand name */
+.logo {
+    /* Makes the logo text larger */
+    font-size: 28px;
+
+    /* Makes the logo text bold */
+    font-weight: bold;
+
+    /* Makes the logo white */
+    color: #ffffff;
+
+    /* Adds spacing between letters */
+    letter-spacing: 2px;
+}
+
+
+/* LOGO SPAN: Highlights the full stop in the logo */
+.logo span {
+    /* Changes the full stop to cyan */
+    color: #00d9ff;
+}
+
+
+/* NAVBAR: Controls the navigation links */
+.navbar {
+    /* Places navigation links horizontally */
+    display: flex;
+
+    /* Adds spacing between navigation links */
+    gap: 30px;
+}
+
+
+/* NAVBAR LINKS: Styles individual navigation links */
+.navbar a {
+    /* Sets the link text colour */
+    color: #cbd5e1;
+
+    /* Sets the link font size */
+    font-size: 15px;
+
+    /* Creates a smooth colour transition on hover */
+    transition: color 0.3s ease;
+}
+
+
+/* NAVBAR HOVER: Changes link colour when the mouse moves over it */
+.navbar a:hover {
+    /* Highlights the active hover state with cyan */
+    color: #00d9ff;
+}
+
+
+/* HOME SECTION: Controls the introductory section */
+.home {
+    /* Makes the section occupy most of the screen height */
+    min-height: 90vh;
+
+    /* Uses flexbox to position the content */
+    display: flex;
+
+    /* Vertically centres the content */
+    align-items: center;
+
+    /* Adds spacing around the section */
+    padding: 80px 8%;
+}
+
+
+/* HOME CONTENT: Controls the introductory text container */
+.home-content {
+    /* Restricts the width of the introduction */
+    max-width: 750px;
+}
+
+
+/* HOME SMALL HEADING: Styles the welcome text */
+.home-content h3 {
+    /* Changes the text colour to cyan */
+    color: #00d9ff;
+
+    /* Sets the text size */
+    font-size: 20px;
+
+    /* Adds spacing below the heading */
+    margin-bottom: 10px;
+
+    /* Adds spacing between letters */
+    letter-spacing: 4px;
+}
+
+
+/* HOME MAIN HEADING: Styles the NEXORA title */
+.home-content h1 {
+    /* Makes the main title very large */
+    font-size: clamp(55px, 10vw, 100px);
+
+    /* Controls the height between title lines */
+    line-height: 1.1;
+
+    /* Adds space below the title */
+    margin-bottom: 15px;
+}
+
+
+/* HOME TITLE SPAN: Highlights the full stop */
+.home-content h1 span {
+    /* Changes the full stop to cyan */
+    color: #00d9ff;
+}
+
+
+/* HOME SECONDARY HEADING: Styles the tagline */
+.home-content h2 {
+    /* Sets the heading size */
+    font-size: clamp(22px, 4vw, 32px);
+
+    /* Sets the heading colour */
+    color: #e2e8f0;
+
+    /* Adds space below the heading */
+    margin-bottom: 20px;
+}
+
+
+/* HOME PARAGRAPH: Styles the introduction text */
+.home-content p {
+    /* Limits the paragraph width for readability */
+    max-width: 600px;
+
+    /* Sets the paragraph text colour */
+    color: #94a3b8;
+
+    /* Sets the paragraph font size */
+    font-size: 17px;
+
+    /* Adds space below the paragraph */
+    margin-bottom: 30px;
+}
+
+
+/* HOME BUTTONS: Arranges the buttons horizontally */
+.home-buttons {
+    /* Places buttons next to each other */
+    display: flex;
+
+    /* Adds space between buttons */
+    gap: 15px;
+
+    /* Allows buttons to move to another line if necessary */
+    flex-wrap: wrap;
+}
+
+
+/* BUTTON: Defines the general button appearance */
+.btn {
+    /* Makes the button behave like a block-level element */
+    display: inline-block;
+
+    /* Adds space inside the button */
+    padding: 12px 25px;
+
+    /* Gives the button a cyan background */
+    background-color: #00d9ff;
+
+    /* Makes the button text dark */
+    color: #080b14;
+
+    /* Makes the button text bold */
+    font-weight: bold;
+
+    /* Rounds the button corners */
+    border-radius: 5px;
+
+    /* Creates a smooth hover animation */
+    transition: 0.3s ease;
+}
+
+
+/* BUTTON HOVER: Changes the button appearance on hover */
+.btn:hover {
+    /* Changes the button background */
+    background-color: #ffffff;
+
+    /* Slightly moves the button upward */
+    transform: translateY(-3px);
+}
+
+
+/* OUTLINE BUTTON: Creates an alternative transparent button */
+.btn-outline {
+    /* Removes the cyan background */
+    background-color: transparent;
+
+    /* Gives the button a cyan border */
+    border: 1px solid #00d9ff;
+
+    /* Makes the text cyan */
+    color: #00d9ff;
+}
+
+
+/* OUTLINE BUTTON HOVER: Changes its appearance when hovered */
+.btn-outline:hover {
+    /* Adds a cyan background */
+    background-color: #00d9ff;
+
+    /* Changes the text to dark */
+    color: #080b14;
+}
+
+
+/* GENERAL SECTION: Controls shared section spacing */
+section {
+    /* Adds space inside the top and bottom of sections */
+    padding: 100px 8%;
+}
+
+
+/* SECTION TITLE: Styles headings across sections */
+.section-title {
+    /* Centres the section heading */
+    text-align: center;
+
+    /* Sets the heading size */
+    font-size: 38px;
+
+    /* Adds space below the heading */
+    margin-bottom: 50px;
+}
+
+
+/* SECTION TITLE SPAN: Highlights selected heading words */
+.section-title span {
+    /* Changes highlighted words to cyan */
+    color: #00d9ff;
+}
+
+
+/* ABOUT SECTION: Controls the about section background */
+.about {
+    /* Adds a slightly lighter background */
+    background-color: #0d1422;
+}
+
+
+/* ABOUT CONTENT: Controls the about text container */
+.about-content {
+    /* Limits the width of the text */
+    max-width: 850px;
+
+    /* Centres the content horizontally */
+    margin: auto;
+
+    /* Centres the text */
+    text-align: center;
+}
+
+
+/* ABOUT PARAGRAPHS: Styles individual paragraphs */
+.about-content p {
+    /* Sets the paragraph colour */
+    color: #94a3b8;
+
+    /* Sets the paragraph size */
+    font-size: 17px;
+
+    /* Adds spacing between paragraphs */
+    margin-bottom: 20px;
+}
+
+
+/* SKILLS CONTAINER: Controls the skill card layout */
+.skills-container {
+    /* Creates a grid layout */
+    display: grid;
+
+    /* Creates responsive columns with a minimum width of 220px */
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+
+    /* Adds spacing between cards */
+    gap: 20px;
+}
+
+
+/* SKILL CARD: Styles each individual skill box */
+.skill-card {
+    /* Adds space inside the card */
+    padding: 30px 20px;
+
+    /* Sets the card background */
+    background-color: #111c2e;
+
+    /* Adds a subtle border */
+    border: 1px solid #1e293b;
+
+    /* Rounds the card corners */
+    border-radius: 8px;
+
+    /* Centres the text inside the card */
+    text-align: center;
+
+    /* Creates a smooth hover transition */
+    transition: 0.3s ease;
+}
+
+
+/* SKILL CARD HOVER: Adds an interactive effect */
+.skill-card:hover {
+    /* Changes the border to cyan */
+    border-color: #00d9ff;
+
+    /* Moves the card slightly upwards */
+    transform: translateY(-5px);
+}
+
+
+/* SKILL CARD HEADING: Styles skill names */
+.skill-card h3 {
+    /* Makes the heading cyan */
+    color: #00d9ff;
+
+    /* Adds space below the heading */
+    margin-bottom: 12px;
+}
+
+
+/* SKILL CARD PARAGRAPH: Styles skill descriptions */
+.skill-card p {
+    /* Changes the description colour */
+    color: #94a3b8;
+
+    /* Sets the description size */
+    font-size: 15px;
+}
+
+
+/* PROJECTS SECTION: Gives the projects area a different background */
+.projects {
+    /* Sets the section background */
+    background-color: #0d1422;
+}
+
+
+/* PROJECTS CONTAINER: Controls project card arrangement */
+.projects-container {
+    /* Creates a grid layout */
+    display: grid;
+
+    /* Automatically adjusts the number of columns */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    /* Adds space between project cards */
+    gap: 25px;
+}
+
+
+/* PROJECT CARD: Styles individual project boxes */
+.project-card {
+    /* Adds internal spacing */
+    padding: 30px;
+
+    /* Sets the card background */
+    background-color: #111c2e;
+
+    /* Adds a border around the card */
+    border: 1px solid #1e293b;
+
+    /* Rounds the corners */
+    border-radius: 8px;
+
+    /* Adds a smooth hover transition */
+    transition: 0.3s ease;
+}
+
+
+/* PROJECT CARD HOVER: Highlights a project when hovered */
+.project-card:hover {
+    /* Changes the border colour */
+    border-color: #00d9ff;
+
+    /* Moves the card upwards slightly */
+    transform: translateY(-5px);
+}
+
+
+/* PROJECT HEADING: Styles project titles */
+.project-card h3 {
+    /* Makes project titles cyan */
+    color: #00d9ff;
+
+    /* Adds space below the title */
+    margin-bottom: 15px;
+}
+
+
+/* PROJECT PARAGRAPH: Styles project descriptions */
+.project-card p {
+    /* Sets the description colour */
+    color: #94a3b8;
+
+    /* Adds spacing below the description */
+    margin-bottom: 20px;
+}
+
+
+/* PROJECT TECHNOLOGIES: Styles the technology labels */
+.project-card span {
+    /* Sets the label colour */
+    color: #ffffff;
+
+    /* Sets the label font size */
+    font-size: 13px;
+}
+
+
+/* CONTACT SECTION: Centres the contact information */
+.contact {
+    /* Centres all content */
+    text-align: center;
+}
+
+
+/* CONTACT PARAGRAPH: Styles the contact introduction */
+.contact p {
+    /* Limits the paragraph width */
+    max-width: 600px;
+
+    /* Centres the paragraph */
+    margin: 0 auto 30px;
+
+    /* Sets the paragraph colour */
+    color: #94a3b8;
+
+    /* Sets the paragraph size */
+    font-size: 17px;
+}
+
+
+/* FOOTER: Styles the bottom section */
+.footer {
+    /* Adds internal spacing */
+    padding: 30px 8%;
+
+    /* Sets the footer background */
+    background-color: #050810;
+
+    /* Centres the footer text */
+    text-align: center;
+
+    /* Adds a subtle top border */
+    border-top: 1px solid #1e293b;
+}
+
+
+/* FOOTER PARAGRAPHS: Styles footer text */
+.footer p {
+    /* Sets the text colour */
+    color: #64748b;
+
+    /* Sets the text size */
+    font-size: 14px;
+
+    /* Adds slight spacing between paragraphs */
+    margin: 5px 0;
+}
+
+
+/* RESPONSIVE DESIGN: Applies styles to tablets and smaller screens */
+@media (max-width: 768px) {
+
+    /* HEADER: Adjusts the navigation bar for smaller screens */
+    .header {
+        /* Changes the layout from horizontal to vertical */
+        flex-direction: column;
+
+        /* Adds space between logo and navigation */
+        gap: 20px;
+
+        /* Reduces horizontal spacing */
+        padding: 20px 5%;
+    }
+
+    /* NAVBAR: Allows navigation links to wrap */
+    .navbar {
+        /* Allows links to move onto another line */
+        flex-wrap: wrap;
+
+        /* Centres the links */
+        justify-content: center;
+
+        /* Reduces the space between links */
+        gap: 15px;
+    }
+
+    /* HOME: Reduces spacing on smaller screens */
+    .home {
+        /* Reduces the minimum section height */
+        min-height: 75vh;
+
+        /* Reduces internal spacing */
+        padding: 70px 5%;
+    }
+
+    /* GENERAL SECTIONS: Reduces section spacing */
+    section {
+        /* Reduces top and bottom padding */
+        padding: 75px 5%;
+    }
+
+}
+
+
+/* RESPONSIVE DESIGN: Applies styles to mobile phones */
+@media (max-width: 480px) {
+
+    /* LOGO: Reduces logo size on mobile */
+    .logo {
+        /* Makes the logo smaller */
+        font-size: 24px;
+    }
+
+    /* NAVBAR LINKS: Reduces navigation text size */
+    .navbar a {
+        /* Makes links smaller */
+        font-size: 13px;
+    }
+
+    /* HOME HEADING: Adjusts the main heading */
+    .home-content h1 {
+        /* Reduces the heading size */
+        font-size: 55px;
+    }
+
+    /* HOME SECONDARY HEADING: Adjusts the tagline */
+    .home-content h2 {
+        /* Reduces the heading size */
+        font-size: 21px;
+    }
+
+    /* HOME PARAGRAPH: Adjusts introductory text */
+    .home-content p {
+        /* Reduces paragraph size */
+        font-size: 15px;
+    }
+
+    /* HOME BUTTONS: Stacks buttons vertically */
+    .home-buttons {
+        /* Changes button direction to vertical */
+        flex-direction: column;
+
+        /* Aligns buttons to the left */
+        align-items: flex-start;
+    }
+
+    /* BUTTONS: Prevents buttons from becoming too wide */
+    .home-buttons .btn {
+        /* Sets a consistent button width */
+        width: 200px;
+
+        /* Centres button text */
+        text-align: center;
+    }
+
+    /* SECTION TITLES: Reduces heading size */
+    .section-title {
+        /* Makes section headings smaller */
+        font-size: 30px;
+    }
+
+}
